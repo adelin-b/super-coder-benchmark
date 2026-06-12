@@ -16,9 +16,9 @@
     "@types/node": "^22.0.0",
     "eslint": "^9.0.0",
     "js-yaml": "^4.1.1",
-    "tsx": "^4.21.0",
+    "tsx": "^4.22.4",
     "typescript": "^5.7.0",
-    "vitest": "^3.0.0"
+    "vitest": "^4.1.8"
   },
   "dependencies": {
     "@effect/schema": "^0.75.0",
